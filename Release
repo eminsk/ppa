@@ -1,24 +1,24 @@
 Architectures: all amd64
 Codename: stable
 Components: main
-Date: Sun, 29 Nov 2026 18:09:59 +0000
+Date: Sun, 29 Nov 2026 19:23:07 +0000
 Description: Official APT repository for eminsk Python packages
 Label: eminsk PPA
 Origin: eminsk PPA
 Suite: stable
 MD5Sum:
- 7c9d26ac9cc74bcd618bde412b3332f9            50803 Packages
- 034d1ffd26fda62e08fafb98b8bed98b             9375 Packages.gz
- a7a5901d5e3ad13d9cfb859d7aa3aca9              212 Release
+ 67c12a0d53b8fe1e3799747c52a6edab            53106 Packages
+ 380557ef9c03d2ca265a6c0f04ff8f3f             9598 Packages.gz
+ 5a75acd50eaf9df0c6453bfe4a12fa7a              212 Release
 SHA1:
- c7865ae93870fd78df280809cfc33d9fd0ae7ce8            50803 Packages
- 7714107db410a70a9021abafa280dfed01228fbe             9375 Packages.gz
- 29d859c275729fe3bb59b7c753675421c4a4d349              212 Release
+ fa5be58f146c03fd4c5e161c24732ebf3e4d566e            53106 Packages
+ c8515e199efc31426f7af022e89d370f46d16432             9598 Packages.gz
+ e8678ba0289b414a8794bccd588688b4aa5fdc90              212 Release
 SHA256:
- 97a4fd197a302c6d86cce6bb66b63fae70cc63153d6e76253ae7e56036841f42            50803 Packages
- 5eaebddece451f474c45385f71e38ff0b5eceff501653e2fcdcda86dcc366d57             9375 Packages.gz
- 15092d95cb35717f40ea6ca24365487150b9cb4d7cb66d3508e009f72f1ba225              212 Release
+ 20a30852a27361067fcc4e5fc17687f78c8d6bf18f774189f11eed7822b46021            53106 Packages
+ 3f97d1a0fbc732b20bf87387618abe0aed139fc10177a1ee5979c555b10c985f             9598 Packages.gz
+ 24f2433f6359c960066ba0ed87ef610bd75542277ff167264f20e7487d8406fa              212 Release
 SHA512:
- 42452d730b78fb75a87cba685efeb26c231bd39dffe1530f7f67fdeebefbe1b8671946cfe97500fcc4003e567a36b31b6a06a43d86ec378be88486660aa9b4ff            50803 Packages
- a2c37184a22b5bbc7bdc6cc61d14cce9a1ad0766eec6113fbdbd858f07358584009f82fcac7d3f001d63107c3f21698353032538ed9ec7814cf08ed712c3ce4a             9375 Packages.gz
- 4642fb9e521e96abedb91b468a96262bd9ed55c854ffbb11705e8737a2a7401cf1f421037c879e369133271b615fb67121dd3f8b7b82abd253d0ff71275e3bfb              212 Release
+ 914f0090fac6fff28c827cae7981bf25c8838525c80c8d8a4221ab4eb21de60812fb217c3904f42f406350e8fc3192572d125dd386a3bf585de8b105d1fd9230            53106 Packages
+ f3f988e19a1cdd9c1f3bb1f26f6e9f10368c73d2aacab90dec6b8bca0d28efa185e8f59cdff48b7507b012c3edfb828cc95f792f205e6d6865e089b740cee6b4             9598 Packages.gz
+ 6f4e3bf22319d7136cdd488a0105576231c037a6ae39beffcf34510a1696ad040d76c629e4222d7d560d004ce0d5f520dbfd47deb4679ce57d7c8a08c17dedb5              212 Release
