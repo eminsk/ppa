@@ -1,24 +1,24 @@
 Architectures: all amd64
 Codename: stable
 Components: main
-Date: Sat, 28 Nov 2026 05:50:54 +0000
+Date: Sun, 29 Nov 2026 04:58:46 +0000
 Description: Official APT repository for eminsk Python packages
 Label: eminsk PPA
 Origin: eminsk PPA
 Suite: stable
 MD5Sum:
  8c9e969094990c42575d19dfe769670e            49217 Packages
- 378118472e7c953c404078b0abc65aff             9132 Packages.gz
- 0bf33c9fb1660a05e6006a59b52e3021              212 Release
+ 9a4654c6b33c7c8a84b9476f0d571994             9132 Packages.gz
+ 4dc2d1db2af317d2226bcc0fe4655b58              212 Release
 SHA1:
  86a7b795e59fb80ac5a8640b092833752f737aff            49217 Packages
- cc8a5df73e824a337f515877f7056818d94c0b03             9132 Packages.gz
- 0f27fc43f003148c089821576583452b6c2e4955              212 Release
+ 3b7af31757862a83ec57974db10b4b35c66a8522             9132 Packages.gz
+ c7e3b9b671e24c4be944b5ff40fae9993ef696a9              212 Release
 SHA256:
  8eb378e34d59c0cee08a784287e3d74c0b6bde4baae7a573a87445e6c90240ef            49217 Packages
- 7ec3acbae0fca23e4943f7a1118d90f706609ed9757351d3c69967069068da81             9132 Packages.gz
- 62e789340157946aab4617f6708515530da30de6bd8c73c0b6f71beb38514ef4              212 Release
+ 1903f114a5d2096dde38f8730a036d118c0963a822dbabe89b28e064543846cc             9132 Packages.gz
+ 8d53873b9c8b715dcbbee892e0b72fbaf2624ba659d5d9da6ba41bc6219acfe1              212 Release
 SHA512:
  8cef3eca61f6b0fddee7538f5fd7991915c9883cc0d2a9f5b17d3403c06f3132a44360e67ea49e90c0ef41f9cbfc7f1e6ffd9a473127ec5e576a7ada65c4e6cc            49217 Packages
- 6c68df74b8e9f4691593d55a0bee201ceb59c3a888b800f46546908321cadb308431d22264f945a5cbce2cc6225eaebbc99572e1e2335101baaf8b32e3f7f33a             9132 Packages.gz
- 98550ed82e8762bff896b8f5ae0c4ce2340220fbd91129dfd472d4b2ffbc34fe7abf88f4ddb5820d3dedd79af3e48126d0a3cbbdd27b355aa334a4a242098b94              212 Release
+ f1772e9340b77af7fd2487b3642f2865ebd7f3c38c84a06edc96c7205077513492ecac737caac3f8147a092df009359e0d36a390c1a8ca199ea771e864dd25c8             9132 Packages.gz
+ 9d476f4f6d9fd8ebaf4034f51f73285b21561beb1f8eb5106c380221efbf16f78f293624707380ec502626db9c9acc7bff400fb9bfbb281d25b6b0846995b814              212 Release
