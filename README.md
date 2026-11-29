@@ -43,8 +43,8 @@ sudo apt install python3-agentjit python3-avito-sdk python3-nanogemm python3-nan
 | `python3-nanorecall` | [eminsk/nanorecall](https://github.com/eminsk/nanorecall) | Private Desktop Memory & Screen Search Engine (Recall Alternative) |
 | `python3-nanovector` | [eminsk/nanovector](https://github.com/eminsk/nanovector) | The SQLite of Vector Search & Episodic Memory (~120KB) |
 | `python3-xlsx-viewer-pro` | [eminsk/xlsx_vievers](https://github.com/eminsk/xlsx_vievers) | Excel formula engine (129 functions), SIMD math & desktop GUI |
-| `python3-wb-sdk-pro` | [eminsk/wildberries_parser](https://github.com/eminsk/wildberries_parser) | All-in-One Wildberries Sync/Async SDK (`v2.6.1`), ProxyPool, `x-wbaas-token` alignment, async WB Wallet, Rank Tracker, Smart Reviews + AI, 13 CLI & 9 MCP Tools |
-| `python3-ozon-sdk-pro` | [eminsk/ozon_parser](https://github.com/eminsk/ozon_parser) | All-in-One Ozon Sync/Async SDK (`v1.3.1`), ProxyPool, Seller INN, Ozon Card, Rank Tracker, Smart Reviews + AI, 14 CLI & 9 MCP Tools |
+| `python3-wb-sdk-pro` | [eminsk/wildberries_parser](https://github.com/eminsk/wildberries_parser) | All-in-One Wildberries Sync/Async SDK (`v2.6.2`), ProxyPool, `x-wbaas-token` alignment, async WB Wallet, Rank Tracker, Smart Reviews + AI (`g4f>=9.0.3` + Official APIs), 13 CLI & 9 MCP Tools |
+| `python3-ozon-sdk-pro` | [eminsk/ozon_parser](https://github.com/eminsk/ozon_parser) | All-in-One Ozon Sync/Async SDK (`v1.3.2`), ProxyPool, Seller INN, Ozon Card, Rank Tracker, Smart Reviews + AI (`g4f>=9.0.3` + Official APIs), 14 CLI & 9 MCP Tools |
 | `python3-yfinance-ta-patterns` | [eminsk/yfinance-ta-patterns](https://github.com/eminsk/yfinance-ta-patterns) | Candlestick pattern scanner & backtesting engine |
 
 ---
