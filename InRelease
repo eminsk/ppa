@@ -4,40 +4,40 @@ Hash: SHA512
 Architectures: all amd64
 Codename: stable
 Components: main
-Date: Sun, 29 Nov 2026 19:44:41 +0000
+Date: Sun, 29 Nov 2026 20:16:12 +0000
 Description: Official APT repository for eminsk Python packages
 Label: eminsk PPA
 Origin: eminsk PPA
 Suite: stable
 MD5Sum:
- 1d19edb1f067a769088d11e731ca029d            55409 Packages
- 24460fa74f56c0d8acfb0e4610928a68             9829 Packages.gz
- 9ebf1b0e632d6aa96ae805605f06db37              212 Release
+ ac96155302c48ee5cf4bb41fc1640475            57712 Packages
+ 3c1294c3e1a29424ae976afbaa660695            10055 Packages.gz
+ 082d370d9fdb7817fb643c2275f3811f              212 Release
 SHA1:
- 8fc86207ff46f233ac418c5999236f9adcd4db02            55409 Packages
- 23a7f7f1a4fe4dae32e0797433b0eb6df6a9b8a4             9829 Packages.gz
- faef7f790e2e605494a40abb4aae042d97e4b8f1              212 Release
+ b016203c5cb4532c02800d2a74ffcd25048333a7            57712 Packages
+ 2d6217309e3df079df3fbf51bd5da839c0d88a09            10055 Packages.gz
+ 0049e3fc96643a60394c2e5ac473267f062043e2              212 Release
 SHA256:
- e4324c78b6270685597190d273c4f694ba539987999179bd8d32d2d01cc1ea51            55409 Packages
- 7f969ddd91bfefd361e12ee9fae52ca937e687da2c6886f6104e265111fc54bb             9829 Packages.gz
- 0b2159fae7de54b582a3e3aa5bcc8a38cb000f0eac1213d719a88e2e3cd805b4              212 Release
+ 1ab88378130b5ff122c34a4cc2c04fef630d229e10df956e7758158cc190be70            57712 Packages
+ 15cbbf33b6eb68e5c6e282319323ede542862760e1861be71849c4f007304b1d            10055 Packages.gz
+ cb799bbf4da0a72850a4ca95a8833cc626a8a057383a571150e373b020c184dd              212 Release
 SHA512:
- 2cda4deedb51ff09d5a2e75efc889f646c058da04d9a51e42ddd710b47cd9a212270d6b67d8678879526c63aeb3a46e659808b7fdd04186c37bd1b8598a8c2c3            55409 Packages
- 9e375b48e657da27f7b8048edab64327abfda08d397c73d9f4c34425cee15a81918c914cc2936905c2df99a06e0c94ef13327e64ea58ec1bfaa2db3cffbd4122             9829 Packages.gz
- 4ecd98d7dbb2952664ba4ab7cbb0ea548587222ce27beb2d00e3f877bc7fd49f0f7c2cbbc0780f8e2b1aa1af8a5771af7f538a24a81a803ab70e2a7ead7c44c1              212 Release
+ 58f26740addffa8f384ef5d4ed6e1337de39b1e49f47b1a3d1ba885e89c6ccc9dac71772283413560d6a794f0dda55ce4d6d50cc1d3575acae667e62da69af3d            57712 Packages
+ 70a667969e9b24c28e69146f3f070a27bb430a4faecc11c4f1eb74326dc24e760a3d8a6ae3d95113f037655464e1b1620e28ce8d9ce13d970940db3713244def            10055 Packages.gz
+ 640e1b9bbcc2982071d498acf2070e7337c624776184b5ae606364e8333b57d11295f6b9a0cd8cb63a176b178e9eb069a6c8e2a2652d8dc5bb3585d20dbf7816              212 Release
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAEBCgAdFiEEwTf7uA5N6BNdx4YYqLL6JDEyCGAFAmsMgKkACgkQqLL6JDEy
-CGCLEw//XIIpW5Ll2/DYSIrh0HO2+ijjoKrDrmrPxGXlCepSwYrXb1HrQEANNoO1
-7u907a06lVtAsGBCFh740K02HDIDFAAyJkdqY2t67a2MnksH46Yl2sCfuAX1ukV5
-95pT23vmAjkejg6SCzJ2MCj9MRkVeRxGO59ST35LGp9OmRC5HSMNQF/QVxHmOz5a
-YkqkyTyS1fkwJAEs5WzzVeIcSHbqdcTkcMyRpV5m0ab5ajHAhxi22a5bYVLMMtr5
-1t7JcH1mexb4Ks7xk05jgwMl9CAlafelHzK2fnfHL9a9g7dzgYu48kA/8DuDQiiS
-E8RkdZeM8fs5/1wcJ8b+9XN14ZRDKsOPOP1iq7eovEoHLcBt1tE129LgNZaWa2xu
-xulGqASawSxrJA5pBBw4EP3udekzR4VUhoZRKaLZlATZrBx/9UPIOjo6mXePfuBu
-IbBrUF74AUtLSIdSMPd0mRKy2FD7XSLceJYU2oLrgsHIhvXXdiLeWhvyKxwAKndD
-geXLqlsolbhxzdhDWu8ZPX2Pwb1Z7XSUKrY1aOreWAwvswUXyi4k2i20pRk8H+4o
-vSCveNrBWmy2L20/4FIoFVgDP5fDxw1owuGt1Fx08eDetd/APFjJ305BFGxjsNkh
-b1MzwyW2bzJyPyfn3KdaujKO18BIpvVXwvIHXIR2tC2NrfZpyRU=
-=0NKQ
+iQIzBAEBCgAdFiEEwTf7uA5N6BNdx4YYqLL6JDEyCGAFAmsMiAwACgkQqLL6JDEy
+CGDz9g/+NtGK5U0C4vnww211BkVdua07bUtdqPuoCDxQDM0M/YnmXQeqafQy2IsH
+XpIXhQUOypZ8a5ogYtfnr82WenT3pP6QXAFYaaVyFXk+BSv0ef8K15jyn/w+6fpH
+/RVFwQPQzmVj+or4PidJSQtj9LVEQyN3ph4i2VU9ly2JOgKBzl6eeDx1z/3wRe6E
+FbnHMaIb2t/BJh1cAlbL1C8VGiKoWeEtvS5QEQJMfAdXw6n1RB3S0rHa2ufoa0ZL
+qjqqMbeZk8tq+vcRAKyajJ6XbeLHsGwNOxtSS15QksyBdcD2WtEXtZTmHggDQONu
+LQbwwJzNgfXqFJ1IfaaT/etTuOIUcHab+whmqnjyn3yiLmaNvlJTx18+H03oNJLK
+ZhhKQR3daAmA7OIHJzZNnJC9y401uC1j6ehyn6B2g6t+vWWRWVhfjpGrJu0AdBhR
+R1XkE0qFe+FrpUOErcEsc0MrNIig91fGAsPNFeI+qkyYzfW7x8O6cbGXT7NWYo4O
+585I6BWjOr+F6MjbpWMQj4hm+kWyd6pEj4rZ+Twx0tKhN1aDXUpwvvxTGcDX5wEa
+Q1xzrGhAcxZnfH32gZ6Dsowyl3ihH8PbiB7frtGmbxzaaWUpqR4xKaqK/o7v1V0c
+51hOo4cleRoVdhwMwvmUbZ6U4h0pTlU1qxX544b2p3GCIpRrq0c=
+=2QME
 -----END PGP SIGNATURE-----
