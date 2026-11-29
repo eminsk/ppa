@@ -438,7 +438,7 @@ sudo apt update</code></pre>
         <div class="code-block" style="align-items: flex-start;">
           <pre id="cmd-docker" style="margin:0; font-family: inherit;"><code>RUN apt-get update && apt-get install -y curl gnupg && \
     curl -sS https://eminsk.github.io/ppa/setup.sh | bash && \
-    apt-get install -y python3-agentjit python3-avito-sdk python3-wb-sdk-pro python3-ozon-sdk-pro python3-pureapk python3-nanovector python3-nanogemm && \
+    apt-get install -y python3-agentjit python3-avito-sdk python3-wb-sdk-pro python3-ozon-sdk-pro python3-pureapk python3-pyfasm64 python3-nanovector python3-nanogemm && \
     rm -rf /var/lib/apt/lists/*</code></pre>
           <button class="copy-btn" onclick="copyText('cmd-docker')">Copy</button>
         </div>
@@ -449,7 +449,7 @@ sudo apt update</code></pre>
     <div class="filter-bar">
       <div>
         <h2 style="font-size: 1.5rem; font-weight: 700; color: #fff;">📦 Available Packages</h2>
-        <span class="stats-badge" id="pkg-count">Showing 10 high-performance packages</span>
+        <span class="stats-badge" id="pkg-count">Showing 11 high-performance packages</span>
       </div>
       <input type="text" id="searchInput" class="search-input" placeholder="🔍 Search packages (e.g. SIMD, agent, excel, gemm)..." oninput="filterPackages()">
     </div>
@@ -461,7 +461,7 @@ sudo apt update</code></pre>
         <div>
           <div class="card-header">
             <span class="pkg-title">python3-pureapk</span>
-            <span class="pkg-tag">all • v1.0.0</span>
+            <span class="pkg-tag">all • v1.0.1</span>
           </div>
           <p class="pkg-desc">
             Pure Python Android APK Engine, Multi-Store Packager &amp; Toolchain. Zero external dependencies, Android 15 16KB page alignment, zipalign, Android Wheels (.whl) unpacking, Cython cloud CI, scaffolding &amp; packaging for Kivy, Pygame, Flet, BeeWare (Toga), Ren'Py, WebView apps, Google Play (.aab), Apple (.ipa), and Windows (.msix).
@@ -473,9 +473,33 @@ sudo apt update</code></pre>
             <button class="copy-btn" style="padding:0.2rem 0.5rem; font-size:0.75rem;" onclick="copyString('sudo apt install -y python3-pureapk')">Copy</button>
           </div>
           <div class="card-actions">
+            <a href="https://eminsk.github.io/pureapk.html" target="_blank" class="btn-secondary">Docs (EN/RU)</a>
             <a href="https://github.com/eminsk/pyapk" target="_blank" class="btn-secondary">GitHub Source</a>
-            <a href="https://pypi.org/project/pureapk/" target="_blank" class="btn-secondary">PyPI Package</a>
-            <a href="python3-pureapk_1.0.0-1_all.deb" class="btn-secondary">Download .deb</a>
+            <a href="python3-pureapk_1.0.1-1_all.deb" class="btn-secondary">Download .deb</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Package: pyfasm64 -->
+      <div class="card" data-name="python3-pyfasm64" data-desc="pyfasm pyfasm64 python ast x86_64 fasm compiler native executable pe elf macho dll no-gil win32 gui pygame fastapi matplotlib numpy">
+        <div>
+          <div class="card-header">
+            <span class="pkg-title">python3-pyfasm64</span>
+            <span class="pkg-tag">all • v2.3.6</span>
+          </div>
+          <p class="pkg-desc">
+            Universal Native No-GIL &amp; PyPy Python-to-FASM x86_64 Compiler &amp; Bundler. Translates Python AST directly to pure machine code (Windows PE64/DLL, Linux ELF64, macOS Mach-O) with bundled FASM Modern SDK, Pygame 2D, Tkinter/Qt, and FastAPI HTTP.
+          </p>
+        </div>
+        <div>
+          <div class="card-cmd">
+            <code>sudo apt install python3-pyfasm64</code>
+            <button class="copy-btn" style="padding:0.2rem 0.5rem; font-size:0.75rem;" onclick="copyString('sudo apt install -y python3-pyfasm64')">Copy</button>
+          </div>
+          <div class="card-actions">
+            <a href="https://eminsk.github.io/pyfasm64.html" target="_blank" class="btn-secondary">Docs (EN/RU)</a>
+            <a href="https://github.com/eminsk/pyfasm" target="_blank" class="btn-secondary">GitHub Source</a>
+            <a href="python3-pyfasm64_2.3.6-1_all.deb" class="btn-secondary">Download .deb</a>
           </div>
         </div>
       </div>
@@ -497,9 +521,10 @@ sudo apt update</code></pre>
             <button class="copy-btn" style="padding:0.2rem 0.5rem; font-size:0.75rem;" onclick="copyString('sudo apt install -y python3-agentjit')">Copy</button>
           </div>
           <div class="card-actions">
-            <a href="https://colab.research.google.com/github/eminsk/agentjit/blob/main/notebooks/AgentJIT_Interactive_Demo.ipynb" target="_blank" class="btn-secondary" style="color: #f59e0b; border-color: rgba(245, 158, 11, 0.4);">? Colab Demo</a>
-            <a href="https://github.com/eminsk/agentjit" target="_blank" class="btn-secondary">GitHub Source</a>
-            <a href="python3-agentjit_0.1.10-1_all.deb" class="btn-secondary">Download .deb</a>
+            <a href="https://eminsk.github.io/agentjit.html" target="_blank" class="btn-secondary">Docs (EN/RU)</a>
+            <a href="https://colab.research.google.com/github/eminsk/agentjit/blob/main/notebooks/AgentJIT_Interactive_Demo.ipynb" target="_blank" class="btn-secondary" style="color: #f59e0b; border-color: rgba(245, 158, 11, 0.4);">🚀 Colab Demo</a>
+            <a href="https://github.com/eminsk/agentjit" target="_blank" class="btn-secondary">GitHub</a>
+            <a href="python3-agentjit_0.1.10-1_all.deb" class="btn-secondary">.deb</a>
           </div>
         </div>
       </div>
@@ -581,7 +606,7 @@ sudo apt update</code></pre>
         <div>
           <div class="card-header">
             <span class="pkg-title">python3-nanogemm</span>
-            <span class="pkg-tag">amd64 • v0.3.6</span>
+            <span class="pkg-tag">amd64 • v0.3.8</span>
           </div>
           <p class="pkg-desc">
             Minimalist, bare-metal General Matrix Multiplication (GEMM) microkernel engine. AVX2/FMA register tiling for sub-microsecond CPU inference in Python.
@@ -593,9 +618,10 @@ sudo apt update</code></pre>
             <button class="copy-btn" style="padding:0.2rem 0.5rem; font-size:0.75rem;" onclick="copyString('sudo apt install -y python3-nanogemm')">Copy</button>
           </div>
           <div class="card-actions">
-            <a href="https://colab.research.google.com/github/eminsk/nanogemm/blob/main/notebooks/benchmark.ipynb" target="_blank" class="btn-secondary" style="color: #f59e0b; border-color: rgba(245, 158, 11, 0.4);">? Colab Demo</a>
-            <a href="https://github.com/eminsk/nanogemm" target="_blank" class="btn-secondary">GitHub Source</a>
-            <a href="python3-nanogemm_0.3.6-1_amd64.deb" class="btn-secondary">Download .deb</a>
+            <a href="https://eminsk.github.io/nanogemm.html" target="_blank" class="btn-secondary">Docs (EN/RU)</a>
+            <a href="https://colab.research.google.com/github/eminsk/nanogemm/blob/main/notebooks/benchmark.ipynb" target="_blank" class="btn-secondary" style="color: #f59e0b; border-color: rgba(245, 158, 11, 0.4);">🚀 Colab Demo</a>
+            <a href="https://github.com/eminsk/nanogemm" target="_blank" class="btn-secondary">GitHub</a>
+            <a href="python3-nanogemm_0.3.8-1_amd64.deb" class="btn-secondary">.deb</a>
           </div>
         </div>
       </div>
@@ -608,7 +634,7 @@ sudo apt update</code></pre>
             <span class="pkg-tag">all • v0.1.7</span>
           </div>
           <p class="pkg-desc">
-            100% Private, offline desktop memory & screen semantic search engine. Open-source Microsoft Recall alternative with zero cloud telemetry, FASM AVX2+FMA/SSE2 acceleration, and perceptual diffing.
+            100% Private, offline desktop memory &amp; screen semantic search engine. Open-source Microsoft Recall alternative with zero cloud telemetry, FASM AVX2+FMA/SSE2 acceleration, and perceptual diffing.
           </p>
         </div>
         <div>
@@ -617,9 +643,10 @@ sudo apt update</code></pre>
             <button class="copy-btn" style="padding:0.2rem 0.5rem; font-size:0.75rem;" onclick="copyString('sudo apt install -y python3-nanorecall')">Copy</button>
           </div>
           <div class="card-actions">
+            <a href="https://eminsk.github.io/nanorecall.html" target="_blank" class="btn-secondary">Docs (EN/RU)</a>
             <a href="https://colab.research.google.com/github/eminsk/nanorecall/blob/main/notebooks/nanorecall_quickstart.ipynb" target="_blank" class="btn-secondary" style="color: #f59e0b; border-color: rgba(245, 158, 11, 0.4);">🚀 Colab Demo</a>
-            <a href="https://github.com/eminsk/nanorecall" target="_blank" class="btn-secondary">GitHub Source</a>
-            <a href="python3-nanorecall_0.1.7-1_all.deb" class="btn-secondary">Download .deb</a>
+            <a href="https://github.com/eminsk/nanorecall" target="_blank" class="btn-secondary">GitHub</a>
+            <a href="python3-nanorecall_0.1.7-1_all.deb" class="btn-secondary">.deb</a>
           </div>
         </div>
       </div>
@@ -632,7 +659,7 @@ sudo apt update</code></pre>
             <span class="pkg-tag">amd64 • v0.1.8</span>
           </div>
           <p class="pkg-desc">
-            The SQLite of Vector Search & Episodic Memory for AI Agents. Bare-metal C99/AVX2+FMA/FASM, single-file .nvec format, zero dependencies in ~120 KB footprint, and Native MCP Server.
+            The SQLite of Vector Search &amp; Episodic Memory for AI Agents. Bare-metal C99/AVX2+FMA/FASM, single-file .nvec format, zero dependencies in ~120 KB footprint, and Native MCP Server.
           </p>
         </div>
         <div>
@@ -641,9 +668,10 @@ sudo apt update</code></pre>
             <button class="copy-btn" style="padding:0.2rem 0.5rem; font-size:0.75rem;" onclick="copyString('sudo apt install -y python3-nanovector')">Copy</button>
           </div>
           <div class="card-actions">
-            <a href="https://colab.research.google.com/github/eminsk/nanovector/blob/main/notebooks/nanovector_quickstart.ipynb" target="_blank" class="btn-secondary" style="color: #f59e0b; border-color: rgba(245, 158, 11, 0.4);">⚡ Colab Demo</a>
-            <a href="https://github.com/eminsk/nanovector" target="_blank" class="btn-secondary">GitHub Source</a>
-            <a href="python3-nanovector_0.1.8-1_amd64.deb" class="btn-secondary">Download .deb</a>
+            <a href="https://eminsk.github.io/nanovector.html" target="_blank" class="btn-secondary">Docs (EN/RU)</a>
+            <a href="https://colab.research.google.com/github/eminsk/nanovector/blob/main/notebooks/nanovector_quickstart.ipynb" target="_blank" class="btn-secondary" style="color: #f59e0b; border-color: rgba(245, 158, 11, 0.4);">🚀 Colab Demo</a>
+            <a href="https://github.com/eminsk/nanovector" target="_blank" class="btn-secondary">GitHub</a>
+            <a href="python3-nanovector_0.1.8-1_amd64.deb" class="btn-secondary">.deb</a>
           </div>
         </div>
       </div>
@@ -665,9 +693,10 @@ sudo apt update</code></pre>
             <button class="copy-btn" style="padding:0.2rem 0.5rem; font-size:0.75rem;" onclick="copyString('sudo apt install -y python3-xlsx-viewer-pro')">Copy</button>
           </div>
           <div class="card-actions">
-            <a href="https://colab.research.google.com/github/eminsk/xlsx_vievers/blob/master/notebooks/xlsx_viewer_quickstart.ipynb" target="_blank" class="btn-secondary" style="color: #f59e0b; border-color: rgba(245, 158, 11, 0.4);">? Colab Demo</a>
-            <a href="https://github.com/eminsk/xlsx_vievers" target="_blank" class="btn-secondary">GitHub Source</a>
-            <a href="python3-xlsx-viewer-pro_1.1.0-1_all.deb" class="btn-secondary">Download .deb</a>
+            <a href="https://eminsk.github.io/xlsx-viewer-pro.html" target="_blank" class="btn-secondary">Docs (EN/RU)</a>
+            <a href="https://colab.research.google.com/github/eminsk/xlsx_vievers/blob/master/notebooks/xlsx_viewer_quickstart.ipynb" target="_blank" class="btn-secondary" style="color: #f59e0b; border-color: rgba(245, 158, 11, 0.4);">🚀 Colab Demo</a>
+            <a href="https://github.com/eminsk/xlsx_vievers" target="_blank" class="btn-secondary">GitHub</a>
+            <a href="python3-xlsx-viewer-pro_1.1.0-1_all.deb" class="btn-secondary">.deb</a>
           </div>
         </div>
       </div>
@@ -677,10 +706,10 @@ sudo apt update</code></pre>
         <div>
           <div class="card-header">
             <span class="pkg-title">python3-yfinance-ta-patterns</span>
-            <span class="pkg-tag">all • v0.3.46</span>
+            <span class="pkg-tag">all • v0.3.75</span>
           </div>
           <p class="pkg-desc">
-            Multi-asset Candlestick Pattern Scanner, AI Confluence Scorer (Trend + RSI + Volume + ATR), Automated Trade Setup generator, Quantitative Backtester, and Native MCP Server.
+            Multi-asset Candlestick Pattern Scanner (all 61 patterns), AI Confluence Scorer (Trend + RSI + Volume + ATR), Automated Trade Setup generator, Quantitative Backtester, and Native MCP Server.
           </p>
         </div>
         <div>
@@ -689,9 +718,10 @@ sudo apt update</code></pre>
             <button class="copy-btn" style="padding:0.2rem 0.5rem; font-size:0.75rem;" onclick="copyString('sudo apt install -y python3-yfinance-ta-patterns')">Copy</button>
           </div>
           <div class="card-actions">
-            <a href="https://colab.research.google.com/github/eminsk/yfinance-ta-patterns/blob/main/notebooks/yfinance_ta_patterns_quickstart.ipynb" target="_blank" class="btn-secondary" style="color: #f59e0b; border-color: rgba(245, 158, 11, 0.4);">? Colab Demo</a>
-            <a href="https://github.com/eminsk/yfinance-ta-patterns" target="_blank" class="btn-secondary">GitHub Source</a>
-            <a href="python3-yfinance-ta-patterns_0.3.46-1_all.deb" class="btn-secondary">Download .deb</a>
+            <a href="https://eminsk.github.io/yfinance-ta-patterns.html" target="_blank" class="btn-secondary">Docs (EN/RU)</a>
+            <a href="https://colab.research.google.com/github/eminsk/yfinance-ta-patterns/blob/main/notebooks/yfinance_ta_patterns_quickstart.ipynb" target="_blank" class="btn-secondary" style="color: #f59e0b; border-color: rgba(245, 158, 11, 0.4);">🚀 Colab Demo</a>
+            <a href="https://github.com/eminsk/yfinance-ta-patterns" target="_blank" class="btn-secondary">GitHub</a>
+            <a href="python3-yfinance-ta-patterns_0.3.75-1_all.deb" class="btn-secondary">.deb</a>
           </div>
         </div>
       </div>
