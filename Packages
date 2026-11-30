@@ -649,6 +649,31 @@ Description: All-in-One Ozon SDK, Smart Reviews, Free/Paid AI Engine, CLI & MCP 
  Optional free g4f AI uses [ai], Desktop GUI (ozon-gui) uses [gui], and optional Chrome
  fallback uses [browser].
 
+Package: python3-ozon-sdk-pro
+Source: python-ozon-sdk-pro
+Version: 1.3.3-1
+Architecture: all
+Maintainer: eminsk <M_N_Nik@yahoo.com>
+Installed-Size: 861
+Depends: python3-httpx, python3-openpyxl, python3-requests, python3:any
+Recommends: python3-tk
+Filename: ./python3-ozon-sdk-pro_1.3.3-1_all.deb
+Size: 276228
+MD5sum: 9d29a57f13efa0cb162d846133da627b
+SHA1: 0a51c6f8fbbfc5030467a815e100dd7f224b7dec
+SHA256: a102b715f01c376fb3f4c605e5694c3fece645f309ad34167fc7ae3f17614fb8
+Section: python
+Priority: optional
+Homepage: https://github.com/eminsk/ozon_parser
+Description: All-in-One Ozon SDK, Smart Reviews, Free/Paid AI Engine, CLI & MCP Server
+ Pure-Python Sync/Async Ozon SDK for Composer API product & category parsing,
+ seller legal company & INN extraction, Ozon Card checkout discount math, Search Rank
+ Tracking, Smart Review Analyzer (offline NLP, free g4f/Ollama, and paid OpenAI/DeepSeek/
+ OpenRouter/ProxyAPI/Groq LLMs), SQLite price tracking, Telegram alerts, Excel/CSV/JSON export,
+ CLI (ozon-parser / ozon-sdk), and 9-tool MCP Server (ozon-mcp).
+ Optional free g4f AI uses [ai], Desktop GUI (ozon-gui) uses [gui], and optional Chrome
+ fallback uses [browser].
+
 Package: python3-pureapk
 Source: python-pureapk
 Version: 1.0.0-1
@@ -1117,6 +1142,31 @@ Description: All-in-One Wildberries SDK, Free/Paid AI Engine, CLI & MCP Server
  pricing engine, Search Rank Tracker, Smart Review Analyzer (offline NLP,
  free g4f/Ollama, and paid OpenAI/DeepSeek/OpenRouter/ProxyAPI/Groq APIs),
  SQLite price tracking, Telegram alerts, Excel/CSV/JSON export, 12-command CLI
+ (wb-parser / wb-sdk), and 9-tool MCP Server (wb-mcp). Optional free g4f AI
+ uses [ai] and Desktop GUI (wb-gui) requires [gui].
+
+Package: python3-wb-sdk-pro
+Source: python-wb-sdk-pro
+Version: 2.6.3-1
+Architecture: all
+Maintainer: eminsk <M_N_Nik@yahoo.com>
+Installed-Size: 889
+Depends: python3-httpx, python3-openpyxl, python3-requests, python3:any
+Recommends: python3-tk
+Filename: ./python3-wb-sdk-pro_2.6.3-1_all.deb
+Size: 282732
+MD5sum: b66222bb974e0d6100b4d0632c8e5caa
+SHA1: fd41a27d30dda8ed2aa3332aff9b9d2a47a7c7de
+SHA256: 7ed9718abf28f2d4e5236fd75f421da2e3877716941070a562f046acddc6fc83
+Section: python
+Priority: optional
+Homepage: https://github.com/eminsk/wildberries_parser
+Description: All-in-One Wildberries SDK, Free/Paid AI Engine, CLI & MCP Server
+ Pure-Python SDK combining direct wbbasket.ru CDN card extraction,
+ dynamic basket-01..65+ upstreams routing, feedbacks1/2 sharding, WB Wallet
+ pricing engine, Search Rank Tracker, Smart Review Analyzer (offline NLP,
+ free g4f/Ollama, and paid OpenAI/DeepSeek/OpenRouter/ProxyAPI/Groq APIs),
+ SQLite price tracking, Telegram alerts, Excel/CSV/JSON export, 14-command CLI
  (wb-parser / wb-sdk), and 9-tool MCP Server (wb-mcp). Optional free g4f AI
  uses [ai] and Desktop GUI (wb-gui) requires [gui].
 
