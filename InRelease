@@ -4,40 +4,40 @@ Hash: SHA512
 Architectures: all amd64
 Codename: stable
 Components: main
-Date: Mon, 30 Nov 2026 05:38:11 +0000
+Date: Tue, 01 Dec 2026 13:35:34 +0000
 Description: Official APT repository for eminsk Python packages
 Label: eminsk PPA
 Origin: eminsk PPA
 Suite: stable
 MD5Sum:
  221e4b715a0932e08dc159280214d2db            60939 Packages
- 218619c41705600ce32f1aa0e8227679            10421 Packages.gz
- ff6ced4bf957cd59d19b8a2bd8e26f03              212 Release
+ d269ddf487b9bd00a5d48bade4a117de            10421 Packages.gz
+ f17b3f6dc7e9938fe7972d7cf457f3a7              212 Release
 SHA1:
  5abbd3a3db02835f76a2b8904801d0a2221b6a6a            60939 Packages
- b4e67be7f72cecfa12cbc7fa22bfdcd3f852c1e0            10421 Packages.gz
- b6e27524cd972bc7e6e08b5f72577432bed352d3              212 Release
+ f00aad871d2529a9c10258736ac782ede6cdb27a            10421 Packages.gz
+ 9c62173ffebb4221cde90a2b6fb26a587ca9a271              212 Release
 SHA256:
  318914122a703d2d33551f3031f68b6c17806f09b260a165eed37371acc64e8e            60939 Packages
- 5c378aa2ca5339b09dc3c9faec4c79de86d01ac5b5f4daae729deca24b98aeec            10421 Packages.gz
- 7bdce43745034afdd150fb3cbd70c6f490b8323d57ef03291623ed4c8b1d47d6              212 Release
+ 20779c60f48804ab17e0ecc6f3cd7a3e7bcb2ea330ded08a28dcedd59352cedf            10421 Packages.gz
+ df74c34120cfb7aa77f9882091d9efe31abc77921bef7dd5f7f65e45b87410ec              212 Release
 SHA512:
  b3a406df6f1d232daf3625d7b2dc7e306e64a505e59bf9af40099df28fd1eef52ab03c09927a2f785e6ce85cb34c0930c541f41a34d8830aebd890c83ca616e9            60939 Packages
- 40138b3f9ac49411f223ef37ba83fc2620d4f2b1123bb5d671ef4839b0901836bb867b380d08ac0523b03619f8b136702e11bdb0ef2aedd1e4ec5a65b8f1f777            10421 Packages.gz
- b1dfeffd22733969ef13f1a858b87ea7484dce7501dce7e70c6f1c236d0d154576ac6ec1751e12888d792ece9891793383f8485470ff19c440d4a90a8c3e7f75              212 Release
+ bd14ff8504ec6ace72d810dee9c03e36d2b69835e2ffc64826c8bdbdd958da2fe27baaa6f79e8228ee7f3a847e0ebe51e4956432df916cda4397cae3aee08c9d            10421 Packages.gz
+ 39587e6b9fba659941a1e024f97b93d5edec390a2e70f7474df718abc9d00e13b7cd5800a2385d068bcbb9a4cb912160f7557dde9c506b86ba378b56b4c65b3c              212 Release
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAEBCgAdFiEEwTf7uA5N6BNdx4YYqLL6JDEyCGAFAmsNC8MACgkQqLL6JDEy
-CGCE6RAApgs55iTV+pNhp72Hi+wU7k1U79fRxF81qHaXn0UYGURiQ/RRakt2CWeb
-Ht/kZAfuzCbNQBlTwG1KapABGSDATzslI0EwFYtq3GDq+R8p1iB1VRnA8EHldKxn
-N9vrysIMQIwXMPi431k3KphJAIcSckwxOpxO2CFIJ6gzIryR3P6b4qUwsTKLWcDk
-W2OCgyA+4vNoYHsXWIwuc8vikTQRP189DK2nTffI8/s11uWoRCHoKM7kw2Lzj4Zx
-amhAgasTnP1eSBkA7z3dTaU5Mu6Pfju4eU78Wm1P3ns6bzJff79H3uP+pKsgKbMo
-eOtKWo4PPSE/V+kcXq1OH+U+drkyfCqeG50YYi18CpUCJ7BDoMgWih9PRNzrrPXA
-48x42rp0WVbqj58bd3UST78fEkcUQARCwJmei+xo3zMd5Jk21ySyBKWtnizWj0Dc
-jWhjxZvVk/jXWEZ/8+E2DrfsMEGsqk0qlfSKmtrBjI1Q0XJlmSC1k43P56UHrfaP
-xg9GgSsCVSjZlvVOokDMj2nkx6gWXB8gv8s0cCLI3LDJpOE2XbwBBsbFod897UiM
-mfLg6D3jGtt+UrYu3lPnEsOHdK0pSR8zBpeOnkZnzQQ2ypbJQI+4nPNw+QLu35Dv
-+SU5ueg5UM6PPwTI5VSagpfyfSR2mLEtWBoCmbDy/tokfmpV0LM=
-=52KH
+iQIzBAEBCgAdFiEEwTf7uA5N6BNdx4YYqLL6JDEyCGAFAmsOzSYACgkQqLL6JDEy
+CGDNDRAAg8sDqMpQ0tQ8XVrb0AHJ5drY2Nwv5XgrMew5Euj50Dezmx9EWKy8WQd7
+vJsvc30YIz0JGwEdnuidEhWa2JK3FswJ48NPHnzW8R2wGicgJSlwKTFpi5BqlM+J
+aCVN7KZT2skmOcdEpS1PohXSf3qDzozh1q5EJAQfOHqvZJzVBMcmdjIVwX1pbnZY
+nxA2uNPnkaB8SejYa9Kr3xICOOIaAE2cBqRUM3C0saCmWi0U/I0oid1dluQ5tozt
+VMyowhu23ps5HYPEw7qslH9r5MqoI+TRAUUJ34wMXoTQeLmYd+jyphSKJnIghoDY
+nfbD6qhDIMbkjp+l7Gid2LX3dfpPPn+OrmUikoxG3ooi4lu2K2zrH0b3pE0UbwN5
+rNTO4WTD/++ec9IiHkXwXzb9R3CgBfgOBBQS1wHWv7h3MXWy8dGI9RZrx203vHb4
+98TdYxhZ3KvMhUHK6JXUHRKSbqWInvpDaeXIc00F1wKHFJiv97bOKSqwYFZy4vjW
+ZGUQWttxtmPO7EP0qbeOJjwm/Pfsgq+t3wp4OHab5yCEDMGFuV0UXkvUS3o9YgYD
+yxT44Az3w+Z+dqlK14kLW0XQD+Q6qEyP4/f549agDAtSHPRScIsYmX8aUpmWyaVK
++H0PuyicyZdiSJBYzGiZr52qKY3QWa5VGUisG8O+yc1sTPelHe8=
+=a6Ag
 -----END PGP SIGNATURE-----
