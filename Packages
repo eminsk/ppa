@@ -718,6 +718,28 @@ Description: Pure Python Android APK Engine, Multi-Store Packager & Toolchain
  toolchains for Kivy, Pygame, Flet, BeeWare (Toga), Ren'Py, and WebView apps,
  plus store bundles for Google Play (.aab), Apple (.ipa), and Windows Store (.msix).
 
+Package: python3-pureapk
+Source: python-pureapk
+Version: 1.15.1-1
+Architecture: all
+Maintainer: eminsk <M_N_N@tut.by>
+Installed-Size: 472
+Depends: python3:any
+Filename: ./python3-pureapk_1.15.1-1_all.deb
+Size: 95590
+MD5sum: 6808fe1b335a16481c5850264a7ab68d
+SHA1: e7e68fcc6b759a3c3a91fbaaa3ae704cbbfea6aa
+SHA256: 0c0282b4117115a4faa395701465216835a6d07a5b02037db288ee3df01bbdc0
+Section: python
+Priority: optional
+Homepage: https://github.com/eminsk/pyapk
+Description: Pure Python Android APK Engine, Multi-Store Packager & Toolchain
+ Ultra-fast zero-dependency Android APK engine, decoder, and multi-store packager
+ written in pure Python. Provides zero-copy memoryview parsing for binary
+ AndroidManifest.xml and DEX headers, with first-class scaffolding and packaging
+ toolchains for Kivy, Pygame, Flet, BeeWare (Toga), Ren'Py, and WebView apps,
+ plus store bundles for Google Play (.aab), Apple (.ipa), and Windows Store (.msix).
+
 Package: python3-pyfasm
 Version: 0.1.0-1
 Architecture: all
