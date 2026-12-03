@@ -242,6 +242,27 @@ Description: Autonomous Avito scraping & data extraction SDK
 
 Package: python3-avito-sdk
 Source: python-avito-sdk
+Version: 0.4.12-1
+Architecture: all
+Maintainer: eminsk <M_N_N@tut.by>
+Installed-Size: 998
+Depends: python3-bs4, python3-openpyxl, python3-requests, python3-socks, python3:any
+Recommends: python3-httpx
+Filename: ./python3-avito-sdk_0.4.12-1_all.deb
+Size: 483032
+MD5sum: ae8b01bc6d73aacb020e1d46247e72f4
+SHA1: 210a686884a87c4542a534051143430ecd128bab
+SHA256: e8be9ce03ce43f72d0333cdc8a2da95c7cc01e38da46ece6b615d0e8a6c9b234
+Section: python
+Priority: optional
+Homepage: https://github.com/eminsk/avito-sdk
+Description: Autonomous Avito scraping & data extraction SDK
+ High-performance headless Avito scraping and data extraction SDK
+ with price tracking, parameters parsing, and async support. Includes
+ CLI commands 'avito', 'avito-sdk', and 'avito-parser'.
+
+Package: python3-avito-sdk
+Source: python-avito-sdk
 Version: 0.4.4-1
 Architecture: all
 Maintainer: eminsk <M_N_N@tut.by>
@@ -730,6 +751,28 @@ Size: 95590
 MD5sum: 6808fe1b335a16481c5850264a7ab68d
 SHA1: e7e68fcc6b759a3c3a91fbaaa3ae704cbbfea6aa
 SHA256: 0c0282b4117115a4faa395701465216835a6d07a5b02037db288ee3df01bbdc0
+Section: python
+Priority: optional
+Homepage: https://github.com/eminsk/pyapk
+Description: Pure Python Android APK Engine, Multi-Store Packager & Toolchain
+ Ultra-fast zero-dependency Android APK engine, decoder, and multi-store packager
+ written in pure Python. Provides zero-copy memoryview parsing for binary
+ AndroidManifest.xml and DEX headers, with first-class scaffolding and packaging
+ toolchains for Kivy, Pygame, Flet, BeeWare (Toga), Ren'Py, and WebView apps,
+ plus store bundles for Google Play (.aab), Apple (.ipa), and Windows Store (.msix).
+
+Package: python3-pureapk
+Source: python-pureapk
+Version: 1.15.2-1
+Architecture: all
+Maintainer: eminsk <M_N_N@tut.by>
+Installed-Size: 512
+Depends: python3:any
+Filename: ./python3-pureapk_1.15.2-1_all.deb
+Size: 104890
+MD5sum: ba18002d871728b472da98069603c27f
+SHA1: 672014837bd7af898d96d08b8132c75fb851fc0e
+SHA256: 04099a60a536ccb88aab2372b7ad757f56ac573632b8df6863f329ad7079a82b
 Section: python
 Priority: optional
 Homepage: https://github.com/eminsk/pyapk
