@@ -263,6 +263,27 @@ Description: Autonomous Avito scraping & data extraction SDK
 
 Package: python3-avito-sdk
 Source: python-avito-sdk
+Version: 0.4.13-1
+Architecture: all
+Maintainer: eminsk <M_N_N@tut.by>
+Installed-Size: 1003
+Depends: python3-bs4, python3-openpyxl, python3-requests, python3-socks, python3:any
+Recommends: python3-httpx
+Filename: ./python3-avito-sdk_0.4.13-1_all.deb
+Size: 484394
+MD5sum: a55bff1fe1ecb8f775748f078f9364c9
+SHA1: 9270dbf00ac9221714ce85ce1dc02644466fdd4d
+SHA256: e7af690a8fe0657edadb49b686974deb5c771ebcf6758ce375b5fa330641e4b5
+Section: python
+Priority: optional
+Homepage: https://github.com/eminsk/avito-sdk
+Description: Autonomous Avito scraping & data extraction SDK
+ High-performance headless Avito scraping and data extraction SDK
+ with price tracking, parameters parsing, and async support. Includes
+ CLI commands 'avito', 'avito-sdk', and 'avito-parser'.
+
+Package: python3-avito-sdk
+Source: python-avito-sdk
 Version: 0.4.4-1
 Architecture: all
 Maintainer: eminsk <M_N_N@tut.by>
