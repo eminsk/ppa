@@ -4,40 +4,40 @@ Hash: SHA512
 Architectures: all amd64
 Codename: stable
 Components: main
-Date: Tue, 08 Dec 2026 09:21:17 +0000
+Date: Wed, 09 Dec 2026 08:58:51 +0000
 Description: Official APT repository for eminsk Python packages
 Label: eminsk PPA
 Origin: eminsk PPA
 Suite: stable
 MD5Sum:
- 5dbe40542ae8baabd35cd7fda7faeb2b            66341 Packages
- ef2b97d68a51d346922bec4546bbcab1            11330 Packages.gz
- 49b134e2a5427c7c6fab31f7289883fc              212 Release
+ ec7d5f68b0781959baacce7428f040b0            67151 Packages
+ 3bf57f2612e1bba54cf976316bb32dce            11439 Packages.gz
+ 3115f237219b02fb51d74f8aea47bfdd              212 Release
 SHA1:
- 2f04c27ae6af9b45d5f28e8455e8f3c05d628d31            66341 Packages
- 79076e6d9e13346255c3311f5f996c455d461791            11330 Packages.gz
- efaa971c4fb8934af208ce9fbcca3586fb656f5f              212 Release
+ ea06a26180b5f714147ca015dfa90ca38e635ed0            67151 Packages
+ 0bca66a227d3930d63a11665aa3128e257cd09b2            11439 Packages.gz
+ dd4b8958178922b152f96bffcef255d1a633623f              212 Release
 SHA256:
- 057a8c6a45d8f7ba3ba8cd492ad643e3a1575c761e3396f4abec358f6f0d2cd8            66341 Packages
- 76c5099c6deef524ba8c2a8a6679c4f03bfc702f5dbface5fdd38d70c1996d04            11330 Packages.gz
- 765ca61fcbd9f8b48ca46c84b62db46fc219f765d6685dde7f77970a3e3f4b27              212 Release
+ b9463ae07db9da18e235d837c5fe5b5eb6d4ff0135bc99518a526da031e8b97b            67151 Packages
+ 2e53277cd7c99462b04c16d8d177472e4a4373a867e068b8199e4828b48b74f7            11439 Packages.gz
+ 3764f30c5d52863a2bc468d4d6b2517f87c72cbc24ad786874b627cf29848ae1              212 Release
 SHA512:
- bc009338cffc58060f801279493ba84c1e9808dc16b4634bc3f1d25b8d627dfb9fedeb28ee3ed73184ac3faa4a5c10dc6803a070c4283a26c75df658957bd873            66341 Packages
- 15e830448645dd99a437470ed760af7e9a05789b02786adb9b6816b9558324e3c3aeada19b39e17a55cb53f42b1d0bfe160f79b78815177ff065ac63bee0005e            11330 Packages.gz
- 8f1bb7d8ee08420c19a51f0e78ff77601a1ed7bcefe67846fdb722733fdba8be3b728312afc5773873ee9572fb387a58d9d1254ed0b2488839e1a118dc41b8b2              212 Release
+ c123373c0c578957095092237c72216f9bfe795daa8078687071349c0f2b0c4436c3f41246d0960c5ba010978b3016d5b6993b07e5d358bab7e59e0a342ec056            67151 Packages
+ fd70a0b61d981ad10daa6bcbc0adc08bb9d26f76b4f88249e191a4ed5a1fbaeb5493fb15a7aa321f70960325dfd0f7da41fc10830cfae60bc0b4df815d775fb4            11439 Packages.gz
+ b3cd1d0dd5d8b432c8201efd45600b576cdeae215550927bbc3c97ae14caf02e85097b80c20d261e5e417e82d138838227ca37a1a7694e1a5267daf03a5cf1b0              212 Release
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAEBCgAdFiEEwTf7uA5N6BNdx4YYqLL6JDEyCGAFAmsXzA0ACgkQqLL6JDEy
-CGCMOg/+KOo0iCkH+b2km/kzkvTN+Z87f4Oc8HQQsMpfruWHmjym4ZJ1mDPOKd+C
-q/7oUpOeHkqFQIEq3dNsQE/PdFf7oFSkGySXo8OrkHoEk3nG0zHQCCSXl3GJP1XL
-LhNENDk9Fd5D/yPVazl2k9+I+aGwZ2VR0c0S3SgUhEXbhZnn3Bak1qoc1EDAwFFL
-BL/fq8mvJKHiqFMIWik2xOycqLa3FU4UriWzIw2Vh5H4mZNNqF5jzr/KNZZTGfNt
-1u0IPuwOpzgLNncdWj+nz0UgRz4aqRNMmyJVzLQlirg5ffHqnED2Fjxs/hi+sG+d
-1VihEguX+gy97AU0iPILoiN+oMUJDT1Rbq9nzcfuxKCD7Po4t5IYHts0CFI0i6X+
-rLYwkHa/UlnEiNTKnoW7yrweBsdD3gRQJ0acHdHQhXbn59aU4WHAv7BX/TYkKs86
-JPb6z0MMBmBnLUw8/rulIWwUo9LFsICXT9ikWcAZFevo8TtCyWHeXllnhArZkdod
-WVN/vT/abX+TwDgWgB09S2r/NpimL/yef1g8zQug8d7GHNsS9ZhCXrHjugd925wU
-9al6/VA9AcuMCr9lRsPc9PreLCSUz7krB6b5TapyITVVoaNCN6eO9rHbHaf6Bod9
-7W6riffBORcRr4WzRJlMd2FQJrYApDvHMbIElypyUq8j53ZVbpI=
-=ywK2
+iQIzBAEBCgAdFiEEwTf7uA5N6BNdx4YYqLL6JDEyCGAFAmsZGEsACgkQqLL6JDEy
+CGB+MxAAofWgRyIGo49B6nqxg5dhYh8GLhXo7/kdAUPcBRjaD0KjIZCVvMY2o6s3
+yFkNb0XknF+o7J6R3FX5RwxxAz8/FZPgthgXv/VWE3hAnwkEXFynUFSi/ZeuYoOH
+5eB6Vf0fjBFcukpVFep36jIKBDLxI/zZKyOOuRFtP89dbqeJPb9Oqc+ff5wStOup
+g59ucSn2oIrkehWeo2bBc5oBplXIFnMK9OPmzTfD7ChzP3IDgHUWAt0gJSzfPrVs
+c7+pNMaQtWz9zwsnpBEnXSLf9HLXtmxKgYOQcg2oMcNx6SPIspFa6rloOjZcCCuy
+xxFp0SzfOIB18FVfzvskRCmikSTYbvca6Vpex8UucOJmav1ZpY9l+b6DbrmwMdVR
+EPrLQdtG5i3zKhSxjhM2RdEpPM5RU8orK38OafhaQFcvCBH7UgARWkdtttXJAPzg
+7t9oY893ETQs9v1H9PxTvxi68GbbYXxu6Ic6CTe1oFepP8N0mse+9UprrDzs6E5f
+nq/QQJsAfbeq/gru0qp2UPvl0xwXH2ASqUxpUnfuwNjpOXnWUF7Wn+GNfeLTKKYk
+yufREqLOMz0li82JqXKotNXdap50z/AeFUvZzmHVUJ9sTtpICP9ki5YaPCMDawpv
+fQDGRk5VTFdtRUMjHaOv93Antr/D6TDmat25BiYCSf673OzGKWE=
+=jxiQ
 -----END PGP SIGNATURE-----
