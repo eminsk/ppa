@@ -1,24 +1,24 @@
 Architectures: all amd64
 Codename: stable
 Components: main
-Date: Thu, 10 Dec 2026 12:28:56 +0000
+Date: Fri, 11 Dec 2026 13:09:48 +0000
 Description: Official APT repository for eminsk Python packages
 Label: eminsk PPA
 Origin: eminsk PPA
 Suite: stable
 MD5Sum:
  34a5235942f1a32cbac6048d1c52aebb            68656 Packages
- 4c41e8a15b8f7a05bd68dda8f818698f            11672 Packages.gz
- 56f96b7f458d657ae108f2e66c1702d8              212 Release
+ 8a682293a316127e73a92e6e8f8eb97a            11672 Packages.gz
+ dea3f17ee2bbf8c323b7381bcf83ed6c              212 Release
 SHA1:
  bb1d5be2aad5bdbad05cf889de0762a16775cab8            68656 Packages
- 333b1e2de3d994a0fce3daa15109231c91a12e39            11672 Packages.gz
- 79f4abddd3f2af964c6cdd18c4b441adbcbc0f73              212 Release
+ bdefcf7163d6c80f55ae9fb94654035b41e70117            11672 Packages.gz
+ 08f237f1e018f56099094a942489943b1147a7af              212 Release
 SHA256:
  61bffbd807059625c1a19d03b463d6ee6cb52a55d64823365ac4a73b8855942b            68656 Packages
- f4765ce21fa17c7675d8a84fcc65d76140626f92036177f2d1c178d26a191c78            11672 Packages.gz
- b18b33ce7d07257ec92b4ce6bd0cfc4a5804d17e22f36c299f01fee6ec6cb940              212 Release
+ 6bc7d152e4f0e42b11621ff9e4ff764c3bd72ec0a75dffc249cf2709a1525db2            11672 Packages.gz
+ a979c30f923a9ff0d595835cce7bec03c8b081c6eaf05c48fda9e1fab4789c0a              212 Release
 SHA512:
  c5e15825ba98affe557823bf546aa7c6f5a476c21cc38eceee10ac4d5ca125a4dd776a74c7f25503098cceba6adc798397230b947cde7592dac7b0d85e0b5bf7            68656 Packages
- 6db591c406a4926821475daa1a5b31aec7d824de4f74d3cd0f61eb78f71ff62060377873e16511a9306333023d9f5aae946416b2262915857364ca2c61ee4ba1            11672 Packages.gz
- 336da4b10d12a53e3b137ea758a8004612f1ddac5294af65eae5eb3261fae5313835e5b75c54686c6825a392399b4ae4bc3f55f37f0b0ceca2d147a0c677db95              212 Release
+ d6712c7722aabca5123f37f29dd9f0ce4730e1708fd94e1e11525705018bd029f8b941805f4d8738c955e100c59502b8ee1752e6467ce92fc872e1ea15889d3e            11672 Packages.gz
+ 65a04e42c54465aa46db158cab2909d5ce04eed200fc17c695a4018dd962db4019ddb2f9d95a7a2db82ab25bb73cf9cbe2f1c4c9d314e868cc036e6e9fa6caf5              212 Release
