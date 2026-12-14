@@ -1116,6 +1116,30 @@ Description: Universal No-GIL & PyPy to pure FASM x64 native compiler
  with true hardware multithreading for Linux ELF, Apple macOS, Windows PE64,
  DLL and bare-metal flat binaries. Fully backward compatible with legacy pyfasm.
 
+Package: python3-pyfasm64
+Version: 2.7.0-1
+Architecture: amd64
+Maintainer: eminsk <M_N_N@tut.by>
+Installed-Size: 7187
+Depends: python3:any
+Conflicts: python3-pyfasm (<< 0.1.1)
+Replaces: python3-pyfasm (<< 0.1.1)
+Provides: python3-pyfasm (= 2.7.0-1)
+Filename: ./python3-pyfasm64_2.7.0-1_amd64.deb
+Size: 924610
+MD5sum: e1bbe17dfc035eb950450e93b2ba8669
+SHA1: 4ff1a936d1bc05a6617032b24e378e4e152d3c1b
+SHA256: 9a026a7be69fbe043dd03b35fde953fe866726abb886867c9aa5cfe4ed42b069
+Section: python
+Priority: optional
+Homepage: https://eminsk.github.io/#pyfasm
+Description: Python-to-x86-64 FASM compiler and project bundler
+ PyFASM64 compiles a documented, checked subset of Python into x86-64 Flat
+ Assembler (FASM) binaries and bundles multi-module projects. Native target
+ formats include Windows PE64, Linux ELF64 and Intel macOS Mach-O. The
+ optional Windows runtime bundle embeds CPython rather than translating
+ third-party packages.
+
 Package: python3-wb-sdk-pro
 Source: python-wb-sdk-pro
 Version: 2.2.0-1
