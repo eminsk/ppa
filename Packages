@@ -1140,6 +1140,30 @@ Description: Python-to-x86-64 FASM compiler and project bundler
  optional Windows runtime bundle embeds CPython rather than translating
  third-party packages.
 
+Package: python3-pyfasm64
+Version: 2.7.1-1
+Architecture: amd64
+Maintainer: eminsk <M_N_N@tut.by>
+Installed-Size: 7366
+Depends: python3:any
+Conflicts: python3-pyfasm (<< 0.1.1)
+Replaces: python3-pyfasm (<< 0.1.1)
+Provides: python3-pyfasm (= 2.7.1-1)
+Filename: ./python3-pyfasm64_2.7.1-1_amd64.deb
+Size: 952282
+MD5sum: faa93896c07602d24c0c94446c6084fc
+SHA1: a87885bd7e289b4c4ede5832c1ec9233cbfc83cd
+SHA256: cddbb537b1ca7c32f5231da3ee4ce0066feb99c869222e11a3aae725ba947d2d
+Section: python
+Priority: optional
+Homepage: https://eminsk.github.io/#pyfasm
+Description: Python-to-x86-64 FASM compiler and project bundler
+ PyFASM64 compiles a documented, checked subset of Python into x86-64 Flat
+ Assembler (FASM) binaries and bundles multi-module projects. Native target
+ formats include Windows PE64, Linux ELF64 and Intel macOS Mach-O. The
+ optional Windows runtime bundle embeds CPython rather than translating
+ third-party packages.
+
 Package: python3-wb-sdk-pro
 Source: python-wb-sdk-pro
 Version: 2.2.0-1
